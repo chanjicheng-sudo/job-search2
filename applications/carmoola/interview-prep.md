@@ -71,3 +71,21 @@ Fintech (car finance app), in target. Not crypto → "digital assets".
 ## Notes
 - Round 1 content unknown. Add what was asked and who the round 2 interviewers are.
 - Verify the latest news on carmoola.co.uk before the call (no 2026 funding round found).
+
+## Likely round 2 questions (Head of Growth) and your answers
+- **How would you grow Carmoola in your first 90 days?** Weeks 1–4: audit tracking, channels
+  and the funnel (soft check → budget → purchase), meet the agencies. Weeks 5–8: creative
+  testing on Meta and TikTok, search terms on Google, one CRO test on the biggest drop-off.
+  Weeks 9–12: scale what lowers cost per funded customer, cut the rest, start a CRM nudge for
+  pre-approved non-buyers.
+- **Which metric would you optimise for?** Not installs or leads alone. Cost per **funded**
+  customer and quality (approval and purchase rate). Same lesson as the LAPTOP prize hunters.
+- **Tell me about a campaign you scaled.** Apple Search Ads, 2 → 26 markets, 128 tests, scaled 5, cut 26.
+- **How do you manage agencies?** Clear brief and KPIs, weekly numbers, own the tracking
+  yourself so you can check their reporting. 3 external partners, 50+ assets.
+- **How would you use creative for car finance?** AI UGC: "I knew my budget before I walked
+  into the dealer". Test hooks (price, speed, no hit on credit score) by format.
+- **Compliance in paid ads?** FinProm and Consumer Duty, representative APR examples, clear
+  and fair claims. I review every regulated ad with Compliance.
+- **Why leave Blockchain.com?** Fixed-term contract ending. Want to own growth end to end at a
+  fintech that makes a complicated process fair.
