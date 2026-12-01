@@ -57,3 +57,22 @@ case may follow.
 ## Watch-outs
 - Never "intern". "Digital assets", not crypto. No Malaysia licence line
 - Don't claim abandonment flows, Braze, Salesforce or HubSpot
+
+## Case studies ranked for this job ad
+1. **Perps research → journey fix (lifecycle, abandonment-like).** Surveyed active, inactive
+   and churned users through CRM (114 responses), found they did not understand perps,
+   explainer + help page reworked with Product → retention +12%. Maps to "journeys, starting
+   with those who abandon" and "read a result, propose the next step".
+2. **Iterable in 24 languages → opens +10% (sends across markets).** Maps to "key
+   communications across markets", "a single send to everyone is never an option", AI in workflow.
+3. **Compliance by market.** UK FinProm approvals, MiCAR, US rules, Malaysia compliance
+   review process with Legal. Maps to "audiences that respect the rules of each market", "no margin for error".
+4. **Lead generation → handover to sales.** iGaming: 120 contacts, LinkedIn lead gen, 20+
+   leads at ~$140 → BD. Publisher outreach → 3 major HNW clients. Malaysia → 4 HNW clients.
+   Maps to "sales-led business", handover to IR, LinkedIn paid support.
+5. **Events and nurture.** Solana Breakpoint: ~1,000 approved registrations, ~500 attendees
+   (X posts, web campaigns to Luma). Malta dinner for 16 senior leaders. Maps to "Community + Events".
+6. **Testing and reporting.** 128 structured tests, scaled 5, cut 26. Reporting automated with
+   Claude Code. Maps to "analyse and test" and the weekly funnel review.
+- Use lightly: AI UGC (AI in workflow), Apple Search Ads (testing). LAPTOP → values
+  ("honour promises", deadlines, owning it at three days' notice).
