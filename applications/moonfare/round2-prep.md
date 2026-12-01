@@ -1,0 +1,59 @@
+# Moonfare — Growth Associate (CRM and lifecycle): round 2 prep
+
+Likely with **Naomi, Growth Lead** (the hiring manager). Expect deeper CRM questions, how
+you think about journeys, compliance by market and testing. An aptitude test and an onsite
+case may follow.
+
+## What Naomi cares about (from the job ad)
+- Interest → lifecycle journeys → **handover to Investor Relations**
+- **Abandonment** journeys first
+- Every send right: **segmentation + each market's compliance rules**
+- **Email calendar**, **marketable audience** (net active, opt-ins), weekly **funnel review**
+- Tests → "read a result, say what it shows, propose the next test"
+- AI in your own workflow. **No margin for error**
+
+## Your 60-second pitch
+- Graduate Growth Marketing Manager at Blockchain.com, Retail, Wealth and Institutional
+- CRM → Iterable in **24 languages**, opens **+10%**
+- Regulated messaging → **UK FinProm, MiCAR, US**, Malaysia compliance review with Legal
+- High net worth → **3 major clients** (publisher outreach), **4 in Malaysia** in month one
+- Research into journeys → perps survey → retention **+12%**
+- AI → automated reporting, ~10 hours a month saved
+
+## Case: design an abandonment journey (have this ready)
+1. **Where they drop:** sign-up → qualification → KYC → fund page → commitment. Start with the biggest drop.
+2. **Trigger:** e.g. started KYC, not finished in 24 hours.
+3. **Sequence (3 emails):**
+   - Day 1: reminder + "pick up where you left off"
+   - Day 3: remove the blocker (what documents you need, how long it takes)
+   - Day 7: trust and value (how funds are vetted) + offer a call with IR
+4. **Segment:** market (compliance rules, language), investor type, product viewed.
+5. **Exit:** completes the step, invests, or IR takes over. Suppress anyone who unsubscribed.
+6. **Test:** hold out a **control group**. Measure completion and handover to IR, not opens.
+7. **Next test:** subject line or send time first, then content.
+
+## Likely questions and your answers
+- **How do you make sure a send goes to the right people?** Build the audience by market
+  and consent, apply each market's rules, check counts and a test send, second pair of eyes
+  on anything regulated. At Blockchain.com every regulated message goes through Compliance.
+- **How would you grow the marketable audience?** Find where people opt out (frequency,
+  irrelevant content), segment better, re-permission campaigns, lead magnets (market
+  outlooks, events), and opt-in prompts at sign-up.
+- **Tell me about a test you ran.** 128 Apple Search Ads tests → scaled 5, cut 26. Or the
+  Iterable localisation → opens +10%.
+- **A test result is flat. What next?** Check sample size and run time, check the segment,
+  then test a bigger change (offer or content, not colour).
+- **How do you work with sales?** Marketing reaches wide, passes on people who are ready.
+  20+ leads to Institutional BD.
+- **How do you use AI?** AI UGC workflow, Iterable localisation API tools, reporting with Claude Code.
+- **Weakness / gap:** not built a full abandonment flow yet → walk through how you would.
+
+## Ask Naomi (two)
+1. Which drop-off point is the biggest today?
+2. Which CRM platform do you use, and how big is the marketable audience?
+3. What would a great first 3 months look like?
+4. How does the handover to Investor Relations work today?
+
+## Watch-outs
+- Never "intern". "Digital assets", not crypto. No Malaysia licence line
+- Don't claim abandonment flows, Braze, Salesforce or HubSpot
