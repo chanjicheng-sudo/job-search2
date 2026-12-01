@@ -76,3 +76,14 @@ case may follow.
    Claude Code. Maps to "analyse and test" and the weekly funnel review.
 - Use lightly: AI UGC (AI in workflow), Apple Search Ads (testing). LAPTOP → values
   ("honour promises", deadlines, owning it at three days' notice).
+
+## User journeys Naomi is likely to deal with (my scenarios, not from Moonfare)
+1. **LinkedIn lead, never signs up:** downloaded a market outlook. → education series (what private markets are, how vetting works) → event/webinar invite → sign-up prompt.
+2. **Signs up, not qualified in their market:** → suppress fund promotions, send only content allowed in that market, re-check status later.
+3. **Qualified, stuck at KYC:** → abandonment flow (reminder → documents needed → trust + call offer). Exit on completion.
+4. **Views the same fund repeatedly, no commitment:** → browse abandonment on that fund, fund-closing date if allowed, offer an IR call. Hand over fast.
+5. **Starts the subscription, does not sign:** highest intent → short reminder, then IR takes over.
+6. **First investment made:** → onboarding (capital calls, portfolio, documents) → next-fund suggestion months later.
+7. **Event invitee:** invite → reminder → attended: follow-up + fund content → no-show: recording + next event.
+8. **Dormant contact (6+ months):** → re-engagement (market outlook, event) → sunset if no response, to protect the net active audience.
+9. **Same fund launch, three markets:** UK, Germany, Singapore → different audiences, disclaimers, language. Some contacts cannot receive it at all.
