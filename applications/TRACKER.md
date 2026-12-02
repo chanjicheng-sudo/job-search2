@@ -13,11 +13,10 @@ interview times come from invites and confirmations sent by email.
 
 | When | Company | Role | What |
 |---|---|---|---|
-| Wed 2 Dec, 09:30–09:45 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | Call 10 Nov → in-office 18 Nov → portfolio 19 Nov → drinks 25 Nov → founder call 26 Nov → silence → emailed Mike and Stephen 30 Nov → **Stephen asked for a call** (1 Dec) | Call Wed 2 Dec 09:30. |
 | Wed 2 Dec, 14:30–15:00 | Propel Digital | Paid Social Consultant | via Rosslyn David (Fernando, LinkedIn) 19 Nov | Recruiter call 20 Nov → Alicia 26 Nov → task brief received 30 Nov | Likely withdrawing; deciding after Noah's update. |
 | Tonic Health | DTC Growth Manager (remote) | via Pivotal London (Nusrat) 30 Nov | Recruiter call 30 Nov, role sent | Decide whether to go forward. |
-| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → **CEO Aidan Rushby 2 Dec: "they really like me"** (Nusrat) | Final task next, then likely offer. |
-| Wed 25 Nov, 18:00 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | Call 10 Nov → in-office 18 Nov → portfolio 19 Nov → team drinks 25 Nov → **founder call with Thijn 26 Nov** | Reply to Stephen (asked how the Thijn call went). Expect a decision. |
+| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → **CEO Aidan Rushby 2 Dec: "they really like me"** (Nusrat) | In-person task to book next week, then likely offer. |
+| Wed 25 Nov, 18:00 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | … founder call 26 Nov → **call with Stephen 2 Dec:** very positive feedback (fit, confidence, "you'll join Noah at some point"); leadership unsure on KPIs for the original role; **deciding on budget for an extra headcount** | Answer promised Thu 3 Dec. |
 
 ## In process
 
