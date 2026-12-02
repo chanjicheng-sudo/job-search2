@@ -1,6 +1,6 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 1 Dec 2026, 07:20 UTC. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 2 Dec 2026, 07:20 UTC. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
@@ -13,6 +13,7 @@ interview times come from invites and confirmations sent by email.
 
 | When | Company | Role | What |
 |---|---|---|---|
+| Wed 2 Dec, 09:30–09:45 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | Call 10 Nov → in-office 18 Nov → portfolio 19 Nov → drinks 25 Nov → founder call 26 Nov → silence → emailed Mike and Stephen 30 Nov → **Stephen asked for a call** (1 Dec) | Call Wed 2 Dec 09:30. |
 | Wed 2 Dec, 14:30–15:00 | Tonic Health | DTC Growth Manager (remote) | via Pivotal London (Nusrat) 30 Nov | Recruiter call 30 Nov, role sent | Decide whether to go forward. |
 | Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie Harris 26 Nov ("loved" her) → **founder interview with Aidan Rushby booked** | Wed 2 Dec 14:30. |
 | Wed 25 Nov, 18:00 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | Call 10 Nov → in-office 18 Nov → portfolio 19 Nov → team drinks 25 Nov → **founder call with Thijn 26 Nov** | Reply to Stephen (asked how the Thijn call went). Expect a decision. |
@@ -22,7 +23,7 @@ interview times come from invites and confirmations sent by email.
 | Company | Role | Applied | Where it stands | Next |
 |---|---|---|---|---|
 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | Call 10 Nov → in-office interview 18 Nov → positive feedback, asked for examples 19 Nov → portfolio sent 19 Nov → Mike confirmed receipt 20 Nov | Feedback and next steps promised this week. Follow up 27 Nov if quiet. |
-| Moonfare | Growth Associate | 5 Nov | TA interview 26 Nov → aptitude test passed → **hiring manager interview with Naomi Chhatwal 1 Dec** (felt positive) | Likely next: case study, then final round (not confirmed). |
+| Moonfare | Growth Associate | 5 Nov | TA 26 Nov → aptitude test → hiring manager Naomi 1 Dec → **team interview** with Bradley Ryan and Matthew Ashley | Send availability (30 min). |
 | Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate (Chief of Staff) 23 Nov → round 2 with Sophie Harris 26 Nov → **through to the next stage** (27 Nov) | Next: in-person test, then founder interview, then decision. Confirm dates with Nusrat. |
 | Artis | Growth Marketing Associate | via Welcome to the Jungle | Screening call 17 Nov, 10:30 | No word since. **Follow up today (24 Nov).** |
 | BVNK | Product Marketing Manager | 29 Oct | Interview with Scott 11 Nov. Notes to Vizma and Emma 11 Nov. Follow-up to Scott sent 20 Nov. | Waiting for a reply. |
