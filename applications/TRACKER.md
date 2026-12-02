@@ -27,7 +27,6 @@ interview times come from invites and confirmations sent by email.
 | Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate (Chief of Staff) 23 Nov → round 2 with Sophie Harris 26 Nov → **through to the next stage** (27 Nov) | Next: in-person test, then founder interview, then decision. Confirm dates with Nusrat. |
 | Artis | Growth Marketing Associate | via Welcome to the Jungle | Screening call 17 Nov, 10:30 | No word since. **Follow up today (24 Nov).** |
 | BVNK | Product Marketing Manager | 29 Oct | Interview with Scott 11 Nov. Notes to Vizma and Emma 11 Nov. Follow-up to Scott sent 20 Nov. | Waiting for a reply. |
-| Propel Digital | Paid Social Consultant | via Rosslyn David (Fernando, LinkedIn) 19 Nov | Recruiter call 20 Nov → Alicia 26 Nov → **task brief received 30 Nov** (strategy + AI prompt design, max 1 hour, presented on Teams) | Decide if worth doing given the pay. Confirm presentation date. |
 | Deblock | Junior Performance Marketing Manager | 12 Nov | Founder offered interview → call with Thomas 13 Nov → AI UGC samples sent 13 Nov → follow-up sent 20 Nov | Follow up again 27 Nov if quiet. |
 
 ## No reply yet
@@ -58,6 +57,7 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 
 | Company | Role | Applied | Outcome |
 |---|---|---|---|
+| Propel Digital (via Rosslyn David) | Paid Social Consultant | 19 Nov | Withdrawn by Jessie 2 Dec, focusing on crypto and fintech |
 | Jumpstart | Marketing stream | 12 Nov | Not progressed 18 Nov; matching-service call on 25 Nov cancelled |
 | Allica Bank | Growth Manager | 12 Nov | Rejected 23 Nov |
 | Primer | (role not in email) | 9 Nov | No response after 14 days (closed 23 Nov) |
