@@ -1,11 +1,11 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 3 Dec 2026, 07:20 UTC. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 3 Dec 2026, 11:40 UTC. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
 
-**35 applications** across 32 companies · **7 in process** · **23 closed** · **5 no reply yet**
+**37 applications** · **6 in process** · **28 closed** · **3 no reply yet**
 
 **Rules:** follow up 7 days after the last contact on anything in process. An application with no response 14 days after the last contact counts as closed. If the company replies later, it moves back to In process.
 
@@ -13,31 +13,28 @@ interview times come from invites and confirmations sent by email.
 
 | When | Company | Role | What |
 |---|---|---|---|
+| Thu 3 Dec, 12:30–12:45 | Carmoola (Nusrat, Pivotal) | Growth Manager | Call with Nusrat for the CEO-round feedback. Raise the Tuesday clash. |
 | Thu 3 Dec | Noah | Digital Marketing Manager | Answer on budget for an extra headcount, promised by Stephen. |
-| Tue 8 Dec, 11:30 (2.5 hours) | Carmoola | Growth Manager | **Final in-person task.** Confirm with Nusrat. |
+| **Tue 8 Dec, 11:30–14:00** | Carmoola | Growth Manager | **Final in-person task** (Primrose Hill). Proposed by Kate, not yet confirmed. |
+| **Tue 8 Dec, 11:30–12:00** | Moonfare | CRM Marketing Associate (Growth Associate) | **Team interview** with Bradley Ryan and Matthew Ashley (Google Meet). **Clashes with Carmoola.** |
+| Tue 8 Dec, 16:00–16:30 | Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | Recruiter call with Jack Malyon (Teams). |
 | Wed 9 Dec, 16:30–17:30 | Propel Digital | Paid Social Consultant | Strategy task presentation (Teams). Considering withdrawing. |
-| Wed 2 Dec, 14:30–15:00 | Propel Digital | Paid Social Consultant | via Rosslyn David (Fernando, LinkedIn) 19 Nov | Recruiter call 20 Nov → Alicia 26 Nov → task brief received 30 Nov | Stage 2 booked Wed 9 Dec 16:30. Likely withdrawing; deciding after Noah's update. |
-| Tonic Health | DTC Growth Manager (remote) | via Pivotal London (Nusrat) 30 Nov | Recruiter call 30 Nov, role sent | Decide whether to go forward. |
-| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → **CEO Aidan Rushby 2 Dec: "they really like me"** (Nusrat) | Final in-person task Tue 8 Dec 11:30 (2.5 hours). Nusrat: "really good" feedback. |
-| Wed 25 Nov, 18:00 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | … founder call 26 Nov → **call with Stephen 2 Dec:** very positive feedback (fit, confidence, "you'll join Noah at some point"); leadership unsure on KPIs for the original role; **deciding on budget for an extra headcount** | Answer promised Thu 3 Dec. |
 
 ## In process
 
 | Company | Role | Applied | Where it stands | Next |
 |---|---|---|---|---|
-| Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | Call 10 Nov → in-office interview 18 Nov → positive feedback, asked for examples 19 Nov → portfolio sent 19 Nov → Mike confirmed receipt 20 Nov | Feedback and next steps promised this week. Follow up 27 Nov if quiet. |
-| Moonfare | Growth Associate | 5 Nov | TA 26 Nov → aptitude test → hiring manager Naomi 1 Dec → **team interview** with Bradley Ryan and Matthew Ashley | Send availability (30 min). |
-| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate (Chief of Staff) 23 Nov → round 2 with Sophie Harris 26 Nov → **through to the next stage** (27 Nov) | Next: in-person test, then founder interview, then decision. Confirm dates with Nusrat. |
-| Artis | Growth Marketing Associate | via Welcome to the Jungle | Screening call 17 Nov, 10:30 | No word since. **Follow up today (24 Nov).** |
-| BVNK | Product Marketing Manager | 29 Oct | Interview with Scott 11 Nov. Notes to Vizma and Emma 11 Nov. Follow-up to Scott sent 20 Nov. | Waiting for a reply. |
-| Deblock | Junior Performance Marketing Manager | 12 Nov | Founder offered interview → call with Thomas 13 Nov → AI UGC samples sent 13 Nov → follow-up sent 20 Nov | Follow up again 27 Nov if quiet. |
+| Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | Call 10 Nov → in-office 18 Nov → portfolio 19 Nov → founder call 26 Nov → **Stephen 2 Dec:** very positive; leadership unsure on KPIs for the original role; deciding on budget for an extra headcount | Answer promised Thu 3 Dec. |
+| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → CEO Aidan Rushby 2 Dec → Nusrat: feedback "really friggin good" | Final in-person task Tue 8 Dec 11:30 (2.5 hours). Call with Nusrat 3 Dec 12:30. |
+| Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | TA 26 Nov → aptitude test → hiring manager Naomi 1 Dec → team interview booked | Tue 8 Dec 11:30, clashes with Carmoola. |
+| Propel Digital | Paid Social Consultant | via Rosslyn David (Fernando, LinkedIn) 19 Nov | Recruiter call 20 Nov → Alicia 26 Nov → task brief 30 Nov | Stage 2 Wed 9 Dec 16:30. Likely withdrawing; deciding after Noah's answer. |
+| Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | 3 Dec (LinkedIn) | Jack Malyon replied same day asking to talk | Call Tue 8 Dec 16:00. |
+| Tonic Health | DTC Growth Manager (remote) | via Pivotal London (Nusrat) 30 Nov | Recruiter call 30 Nov, role sent | Decide whether to go forward. |
 
 ## No reply yet
 
 | Company | Role | Applied | Closes on |
 |---|---|---|---|
-| JPMorganChase | Conversion Rate Optimisation Manager | 12 Nov | 26 Nov |
-| Aave Labs | Senior Growth Marketing Manager | 17 Nov | 1 Dec |
 | Blitzed | Senior Digital Marketing Manager | 20 Nov | 4 Dec |
 | Cleo | Growth Marketing Manager, Performance | 20 Nov | 4 Dec |
 | Decentralized Masters | CRO Strategist | 21 Nov | 5 Dec |
@@ -60,6 +57,11 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 
 | Company | Role | Applied | Outcome |
 |---|---|---|---|
+| Artis | Growth Marketing Associate | via Welcome to the Jungle | No response after 14 days since the 17 Nov screening (closed 1 Dec) |
+| BVNK | Product Marketing Manager | 29 Oct | No response after 14 days since the 20 Nov follow-up (closed 4 Dec) |
+| Deblock | Junior Performance Marketing Manager | 12 Nov | No response after 14 days since the 20 Nov follow-up (closed 4 Dec) |
+| Aave Labs | Senior Growth Marketing Manager | 17 Nov | No response after 14 days (closed 1 Dec) |
+| JPMorganChase | Conversion Rate Optimisation Manager | 12 Nov | No response after 14 days (closed 26 Nov) |
 | Jumpstart | Marketing stream | 12 Nov | Not progressed 18 Nov; matching-service call on 25 Nov cancelled |
 | Allica Bank | Growth Manager | 12 Nov | Rejected 23 Nov |
 | Primer | (role not in email) | 9 Nov | No response after 14 days (closed 23 Nov) |
