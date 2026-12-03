@@ -1,6 +1,6 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 2 Dec 2026, 07:20 UTC. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 3 Dec 2026, 07:20 UTC. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
@@ -13,9 +13,12 @@ interview times come from invites and confirmations sent by email.
 
 | When | Company | Role | What |
 |---|---|---|---|
-| Wed 2 Dec, 14:30–15:00 | Propel Digital | Paid Social Consultant | via Rosslyn David (Fernando, LinkedIn) 19 Nov | Recruiter call 20 Nov → Alicia 26 Nov → task brief received 30 Nov | Likely withdrawing; deciding after Noah's update. |
+| Thu 3 Dec | Noah | Digital Marketing Manager | Answer on budget for an extra headcount, promised by Stephen. |
+| Tue 8 Dec, 11:30 (2.5 hours) | Carmoola | Growth Manager | **Final in-person task.** Confirm with Nusrat. |
+| Wed 9 Dec, 16:30–17:30 | Propel Digital | Paid Social Consultant | Strategy task presentation (Teams). Considering withdrawing. |
+| Wed 2 Dec, 14:30–15:00 | Propel Digital | Paid Social Consultant | via Rosslyn David (Fernando, LinkedIn) 19 Nov | Recruiter call 20 Nov → Alicia 26 Nov → task brief received 30 Nov | Stage 2 booked Wed 9 Dec 16:30. Likely withdrawing; deciding after Noah's update. |
 | Tonic Health | DTC Growth Manager (remote) | via Pivotal London (Nusrat) 30 Nov | Recruiter call 30 Nov, role sent | Decide whether to go forward. |
-| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → **CEO Aidan Rushby 2 Dec: "they really like me"** (Nusrat) | In-person task to book next week, then likely offer. |
+| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → **CEO Aidan Rushby 2 Dec: "they really like me"** (Nusrat) | Final in-person task Tue 8 Dec 11:30 (2.5 hours). Nusrat: "really good" feedback. |
 | Wed 25 Nov, 18:00 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | … founder call 26 Nov → **call with Stephen 2 Dec:** very positive feedback (fit, confidence, "you'll join Noah at some point"); leadership unsure on KPIs for the original role; **deciding on budget for an extra headcount** | Answer promised Thu 3 Dec. |
 
 ## In process
