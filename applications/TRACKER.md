@@ -1,6 +1,6 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 3 Dec 2026, evening. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 4 Dec 2026, 07:20 UTC. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
@@ -55,7 +55,7 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 
 | Company | Role | Applied | Outcome |
 |---|---|---|---|
-| Propel Digital | Paid Social Consultant | 19 Nov (recruiter) | Withdrew 3 Dec, before the stage 2 presentation |
+| Propel Digital | Paid Social Consultant | 19 Nov (recruiter) | Withdrew 3 Dec, before the stage 2 presentation. Fernando acknowledged the same day. |
 | Artis | Growth Marketing Associate | via Welcome to the Jungle | No response after 14 days since the 17 Nov screening (closed 1 Dec) |
 | BVNK | Product Marketing Manager | 29 Oct | No response after 14 days since the 20 Nov follow-up (closed 4 Dec) |
 | Deblock | Junior Performance Marketing Manager | 12 Nov | No response after 14 days since the 20 Nov follow-up (closed 4 Dec) |
