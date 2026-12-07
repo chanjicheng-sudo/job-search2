@@ -1,6 +1,6 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 5 Dec 2026, 07:20 UTC. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 7 Dec 2026. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
@@ -15,6 +15,7 @@ interview times come from invites and confirmations sent by email.
 |---|---|---|---|
 | Waiting | Noah | Digital Marketing Manager | Answer promised 3 Dec didn't come. Check-in sent to Stephen 4 Dec. |
 | **Tue 8 Dec, 11:30–12:00** | Moonfare | CRM Marketing Associate (Growth Associate) | **Team interview** with Bradley Ryan and Matthew Ashley (Google Meet). |
+| Thu 10 Dec, after 13:30 (proposed) | Moonfare | CRM Marketing Associate (Growth Associate) | Case study presentation in office (60 min), if Tuesday goes well. |
 | Tue 8 Dec, 16:00–16:30 | Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | Recruiter call with Jack Malyon (Teams). |
 | **Wed 9 Dec, 12:00–14:30** | Carmoola | Growth Manager | **Final: in-person case study** with Kate and Sophie, Primrose Hill. Accepted 4 Dec. |
 
@@ -24,7 +25,7 @@ interview times come from invites and confirmations sent by email.
 |---|---|---|---|---|
 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | Call 10 Nov → in-office 18 Nov → portfolio 19 Nov → founder call 26 Nov → **Stephen 2 Dec:** very positive; leadership unsure on KPIs for the original role; deciding on budget for an extra headcount | Answer promised 3 Dec, not received. Check-in sent 4 Dec. |
 | Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → CEO Aidan Rushby 2 Dec → Nusrat: feedback "really friggin good" | Final case study Wed 9 Dec 12:00–14:30, in person. |
-| Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | TA 26 Nov → aptitude test → hiring manager Naomi 1 Dec → team interview booked | Team interview Tue 8 Dec 11:30. |
+| Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | TA 26 Nov → aptitude test → hiring manager Naomi 1 Dec → team interview booked | Team interview Tue 8 Dec 11:30 (offered to move to today). Then take-home case study, presented in office; Thu 10 Dec after 13:30 proposed. They offered to move quickly. |
 | Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | 3 Dec (LinkedIn) | Jack Malyon replied same day asking to talk | Call Tue 8 Dec 16:00. |
 | Tonic Health | DTC Growth Manager (remote) | via Pivotal London (Nusrat) 30 Nov | Recruiter call 30 Nov, role sent | Decide whether to go forward. |
 
@@ -72,7 +73,7 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 | Bleap | Operations Manager | 5 Nov | No response after 14 days (closed 19 Nov) |
 | Alpaca | Crypto Operations Associate – EMEA | 6 Nov | No response after 14 days (closed 20 Nov) |
 | eToro | Junior Marketing Manager (UK) | 6 Nov | No response after 14 days (closed 20 Nov) |
-| Plasma | Growth Lead – Performance Marketing | 27 Oct | Closed 20 Nov (marked by Jessie) |
+| Plasma | Growth Lead – Performance Marketing | 27 Oct | Closed 20 Nov (marked by Jessie). Spoke to Charlotte: not the experience level she wanted. Jumpstart re-surfaced it 5 Dec; Kabir chose not to put her forward (6 Dec). |
 | Lucky Egg (via Pivotal London) | Role from recruiter spec | 4 Nov | Closed 20 Nov (marked by Jessie) |
 | Kraken | AI Growth Ops | 29 Oct | Rejected 30 Oct |
 | Capital.com | Product Marketing Manager | 2 Nov | Rejected 4 Nov |
