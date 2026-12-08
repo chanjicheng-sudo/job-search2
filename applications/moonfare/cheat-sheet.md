@@ -155,3 +155,37 @@ More or less: **fund marketing is product marketing where the products are funds
 - Direct: investor → Moonfare. Advised: investor → private bank → platform (Titanbay, iCapital, maybe Moonfare) → fund.
 - **CRM angle:** "For a wealthy investor, the alternative to Moonfare is often their private bank. CRM is how Moonfare offers that personal, trusted guidance at scale."
 - **Ask:** "How much of the business comes through partners like private banks, versus direct investors?"
+
+---
+
+# Part 3: Sharpened answers from the team interview (8 Dec), for the CMO case study
+
+**Overall:** the substance was solid every time; the stumbles were delivery. Two habits to keep: **lead with what transfers**, and **end every past example with how it applies to Moonfare**.
+
+## "Why still launch in Nigeria with prize hunters?"
+Reason → problem → root cause → fix → honest status:
+> "Nigeria was too big to skip and we needed distribution pace. The real problem wasn't the market. The reward token was illiquid, so prize hunters dumped it on the exchange, which we only saw in the post-mortem. For wave 2 we changed the setup, and distribution is now at the pace we want; full results aren't in yet. The lesson: design incentives for the behaviour you want, not just the sign-up."
+
+## "How would you bring the perps work to Moonfare?"
+Start with what *does* transfer:
+> "The specific findings were case-specific, but **the method transfers directly**. I'd map Moonfare's user journey, find where investors stall, for example between KYC and first commitment, and test what moves them forward."
+
+## "What do you know about private equity?"
+> "Private equity invests in private companies through funds run by managers like KKR or EQT, grouped mainly by strategy: buyout, growth, venture, secondaries. It's long-term, usually around ten years, with capital drawn down over time through capital calls, and high minimums. Moonfare pools individual investors through feeder funds so they can access top funds from about €50k, with a secondary market for some liquidity."
+- **CRM angle:** illiquidity and capital calls are exactly what investors need educating on.
+
+## "What do you know about Moonfare?"
+What you said was strong (lower entry ~€50k vs going direct; multi-jurisdictional vs mostly single-market French direct competitors). **Add:** access to top managers (KKR, EQT, Carlyle), fully digital, secondary market.
+
+## "How did you learn crypto before Blockchain.com?"
+Reading, socials, X communities, podcasts. **Add the link:**
+> "…and I'm doing the same with private markets now: Moonfare's content, how competitors position themselves, how feeders and capital calls work. I like going deep before day one."
+
+## "What makes a good lead handoff?"
+Your example was a real handoff: exploratory, so you **qualified leads manually** (LinkedIn checks), **handed the list to BD/sales**, and **asked for feedback on lead quality**. Frame it with the four parts:
+1. **Ready:** criteria agreed with sales (Moonfare: eligible, KYC started/done, engaged with a fund, likely ticket size).
+2. **Context:** pass on history, interests, source, what they've been sent.
+3. **Speed and ownership:** agreed follow-up time; one owner per stage.
+4. **Feedback loop:** sales reports what converted; marketing refines the criteria. Measure handoff conversion and time to first investment.
+> "Because it was exploratory, I qualified leads manually, handed them to sales and asked for feedback on quality. That's the start of a good handoff. The next step is turning what sales tells you into clear criteria and automating them, so the right investor reaches a relationship manager at the right moment with full context."
+- **Possible case-study theme:** for high-value investors, the CRM → relationship-manager handoff may be the most important step in Moonfare's funnel.
