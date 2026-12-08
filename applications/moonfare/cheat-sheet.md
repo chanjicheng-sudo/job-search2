@@ -56,3 +56,102 @@
 > "I've really enjoyed this. I'm looking forward to the case study if we move forward."
 
 **Green flags to listen for:** clear CRM ownership · testing and data in how they work · Bradley and Matthew work well together · they can say what 90-day success looks like.
+
+---
+
+# Part 2: Your questions, answered
+
+## How to answer any question (the flow)
+1. **What type?** About you · behaviour ("a time you…") · how you'd do the job ("how would you…") · fit.
+2. **Which value?** Hungry (initiative) · humble (feedback, credit) · smart (reasoning, data) · sharp (speed, priorities).
+3. **Pick the story:** AI UGC · dashboard/feedback · 128 tests · $21k reallocation · CRM localisation · Malaberg Compliance.
+4. **Structure, result first, ~1 min:**
+   - Behaviour: result → situation → what *you* did → what you learned.
+   - "How would you": diagnose → segment → short plan → how you'd measure.
+   - Fit: answer → evidence → link to Moonfare.
+5. **Make it about Moonfare** in the last line ("…which matters even more with a regulated product").
+6. **Check:** credit given? gap admitted? under a minute? numbers labelled?
+
+**If you go blank:** "Good question, let me think for a second." Then AI UGC, or "First I'd want to understand where the drop-off is…"
+
+| | Bradley | Matthew |
+|---|---|---|
+| Probing | Writing, tone, compliance, collaboration | Segments, launch timing, numbers |
+| Your link | "CRM helps your content reach more people" | "CRM converts interest before the window closes" |
+| Values | Humble, smart | Sharp, hungry |
+
+## How the team probably works (inferred, confirm in the call)
+- **Bradley (Comms & Content):** brand voice, insights, fund explainers, newsletters, PR, social; likely the Compliance link for wording.
+- **Matthew (Fund Marketing):** each fund launch: positioning, timeline, filling the subscription window.
+- **You (CRM):** the bridge: Bradley's content flows into Matthew's launches through CRM.
+- **CMO:** strategy and budget; runs your case study.
+- **A launch:** Matthew briefs → Bradley's team creates and gets wording approved → you build segments, teaser/launch/reminders and triggers → you report subscriptions by segment.
+- **Ask:** "How does ownership split between you on a launch?"
+
+## Is Matthew product marketing?
+More or less: **fund marketing is product marketing where the products are funds.** Positioning, go-to-market, sales enablement, money committed. Difference: launches have a **fixed window and target**, so it's closer to a campaign with a deadline. That's why CRM matters to him. Optional ask: "Does fund marketing also cover the platform, or is that separate?"
+
+## Why Moonfare? (~45 sec)
+> **Mission:** "What draws me to Moonfare is access. Private markets were traditionally open only to institutions and the very wealthy, and Moonfare opens them up to individual investors. That's what pulled me into crypto too, but Moonfare does it in a regulated, long-term asset class, which is where I want to build my career."
+> **Role:** "Investing in a private markets fund is a big, considered decision. People need education, trust and the right information at the right moment. That's what good CRM does, from onboarding to fund launches."
+> **You:** "I've done regulated financial marketing with weekly Compliance reviews, run campaigns across 26 countries, and I come from psychology, so understanding *why* people decide is what I enjoy most."
+
+- Mention something specific only if you've actually seen it on moonfare.com today.
+- "Why not stay in crypto?" → "I want to build in a more established, regulated part of finance. The trust and compliance skills carry over, and the decisions are more considered, which makes the marketing more interesting."
+
+## How Moonfare makes private equity accessible (from moonfare.com)
+- **Pooling:** Luxembourg feeder funds combine many investors into one commitment to a top fund.
+- **Minimums:** direct access usually **€5–10m+**; Moonfare from **€50k** (Europe/Asia), **$75k** (US), **€25k** (secondary fund), **€10k** (ELTIF).
+- **Admin handled:** capital calls, distributions, paperwork on the platform.
+- **The limit:** most products are for **qualified investors** (in the UK, certified high-net-worth or sophisticated). Say "opening private markets to individual investors", **not** "anyone can invest".
+- **Line:** "Moonfare brings the minimum for top-tier private equity down from millions to tens of thousands by pooling investors, and handles the complexity on the platform."
+- **CRM angle:** wealthy, trust-heavy, high-value audience; every qualified lead matters; onboarding (eligibility → KYC) is critical.
+- Don't quote AUM, investor numbers or returns unless you've seen them on moonfare.com.
+
+## Moonfare's competitive advantage
+1. **Access to top managers:** covers 250+ managers; selects ~20–30 funds a year.
+2. **Lower minimums** (above).
+3. **Fully digital:** sign-up to reporting on the platform, versus paperwork-heavy private banks.
+4. **Secondary marketplace:** investors can sell positions early.
+5. **Breadth and reach:** single funds, portfolios, co-investment, secondaries, ELTIF, across many countries.
+
+> "Moonfare's edge is curated access to top managers, a digital experience and low minimums. But for a big, considered investment, that only works if investors understand and trust it. That's where CRM comes in: education, timing, and turning first-time investors into repeat ones."
+
+## The wider market (background only, don't name competitors unless asked)
+- **Direct to individuals:** Titanbay (now mostly via banks), Liqid (DE), ADDX (SG), Yieldstreet (US).
+- **Via advisers:** iCapital, CAIS (US), Allfunds.
+- **Big managers and apps:** evergreen funds (Blackstone, KKR, Apollo, Partners Group); ELTIFs on apps like Trade Republic and Scalable Capital.
+- **Line if asked:** "Access is getting competitive, with evergreen funds and retail apps entering. Moonfare's advantage is curated access and a strong digital experience, and CRM turns that into loyalty and repeat investment."
+
+## Moonfare vs Titanbay
+| | Moonfare | Titanbay |
+|---|---|---|
+| Customer | Individual investors directly (B2C) | Wealth managers and private banks (B2B2C), white-labelled |
+| Model | Luxembourg feeder funds | Same |
+| Minimum | From €50k (€10k ELTIF, €25k secondaries) | From £100k (€100k fund-of-funds) |
+| Who brings investors | **Moonfare's own marketing** | Partner banks' relationship managers |
+| Brand | Consumer brand | Behind partners' brands |
+
+> "What I find interesting is the direct relationship with investors. Some platforms sell through private banks, but Moonfare owns the relationship, so CRM and content directly drive growth."
+
+(One source says Moonfare also works with banks and wealth managers. Not confirmed; don't claim either way.)
+
+## Direct B2C competitors (from review sites)
+| Platform | How it differs |
+|---|---|
+| **Altaroc** (FR) | One flagship fund a year, from €100k: focused, less choice |
+| **Fundora** (FR) | From €100 retail / €30k premium; invests for you under mandate |
+| **Ramify** (FR) | From €1k; 50–60 funds; inside French tax wrappers |
+| **Anaxago** (FR) | Crowdfunding, club deals, start-ups, real estate |
+| **Opale Capital** (FR) | Feeder funds; PE, private debt, infrastructure |
+| **Liqid** (DE) · **ADDX** (SG) · **Yieldstreet/Willow Wealth** (US) | Digital private bank · Asian exchange · US retail alternatives |
+
+- **Moonfare's strengths:** biggest pan-European player; top international managers (KKR, EQT, Carlyle, Permira); widest product range; own secondary market.
+- **Weaknesses:** higher minimums (€25–100k vs €100–1k); smaller sophisticated audience. The €10k ELTIF is its answer.
+- **Line if asked:** "Competitors are going lower on minimums. Moonfare's edge is top-tier managers and breadth. CRM's job is making that premium feel worth it."
+
+## Are Titanbay's clients (private banks, wealth managers) competitors?
+**Partly.** They serve the **same wealthy investors**, so they compete for the same money, with the advantage of an existing trusted relationship. But they could also be **partners or channels** for Moonfare.
+- Direct: investor → Moonfare. Advised: investor → private bank → platform (Titanbay, iCapital, maybe Moonfare) → fund.
+- **CRM angle:** "For a wealthy investor, the alternative to Moonfare is often their private bank. CRM is how Moonfare offers that personal, trusted guidance at scale."
+- **Ask:** "How much of the business comes through partners like private banks, versus direct investors?"
