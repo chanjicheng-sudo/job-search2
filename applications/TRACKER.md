@@ -5,7 +5,7 @@ from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
 
-**37 applications** · **5 in process** · **29 closed** · **3 no reply yet**
+**37 applications** · **4 in process** · **30 closed** · **3 no reply yet**
 
 **Rules:** follow up 7 days after the last contact on anything in process. An application with no response 14 days after the last contact counts as closed. If the company replies later, it moves back to In process.
 
@@ -26,7 +26,6 @@ interview times come from invites and confirmations sent by email.
 | Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → CEO Aidan Rushby 2 Dec → Nusrat: feedback "really friggin good" | Final case study Wed 9 Dec 12:00–14:30, in person. Nusrat sent notes on what to expect and briefed her by phone (7 Dec). |
 | Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | TA 26 Nov → aptitude test → hiring manager Naomi 1 Dec → team interview booked | Team interview with Bradley and Matthew done 8 Dec; follow-up email sent same day. Then take-home case study presented in office with the CMO; she proposed Tue 15 Dec and asked for a decision by Wed 16 (7 Dec); awaiting Paulina's confirmation. |
 | Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | 3 Dec (LinkedIn) | Jack Malyon replied same day asking to talk | Call Tue 8 Dec 16:00. |
-| Tonic Health | DTC Growth Manager (remote) | via Pivotal London (Nusrat) 30 Nov | Recruiter call 30 Nov, role sent | Decide whether to go forward. |
 
 ## No reply yet
 
@@ -73,6 +72,7 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 | Alpaca | Crypto Operations Associate – EMEA | 6 Nov | No response after 14 days (closed 20 Nov) |
 | eToro | Junior Marketing Manager (UK) | 6 Nov | No response after 14 days (closed 20 Nov) |
 | Plasma | Growth Lead – Performance Marketing | 27 Oct | Closed 20 Nov (marked by Jessie). Spoke to Charlotte: not the experience level she wanted. Jumpstart re-surfaced it 5 Dec; Kabir chose not to put her forward (6 Dec). |
+| Tonic Health | DTC Growth Manager (remote) | via Pivotal London 30 Nov | Closed 8 Dec (marked by Jessie) |
 | Lucky Egg (via Pivotal London) | Role from recruiter spec | 4 Nov | Closed 20 Nov (marked by Jessie) |
 | Kraken | AI Growth Ops | 29 Oct | Rejected 30 Oct |
 | Capital.com | Product Marketing Manager | 2 Nov | Rejected 4 Nov |
