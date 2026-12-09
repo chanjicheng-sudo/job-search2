@@ -1,11 +1,11 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 8 Dec 2026. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 9 Dec 2026. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
 
-**37 applications** · **4 in process** · **30 closed** · **3 no reply yet**
+**37 applications** · **5 in process** · **29 closed** · **3 no reply yet**
 
 **Rules:** follow up 7 days after the last contact on anything in process. An application with no response 14 days after the last contact counts as closed. If the company replies later, it moves back to In process.
 
@@ -15,8 +15,8 @@ interview times come from invites and confirmations sent by email.
 |---|---|---|---|
 | By ~Wed 16 Dec | Noah | Digital Marketing Manager | Answer promised 3 Dec didn't come. Check-in 4 Dec; second LinkedIn message 7 Dec (two other opportunities at final decisions). Personal decision point ~16 Dec. |
 | Tue 15 Dec (proposed) | Moonfare | CRM Marketing Associate (Growth Associate) | Case study presentation in office (60 min) with the CMO, if the team interview went well. Decision expected 15–16 Dec. |
-| Tue 8 Dec, 16:00–16:30 | Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | Recruiter call with Jack Malyon (Teams). |
-| **Wed 9 Dec, 12:00–14:30** | Carmoola | Growth Manager | **Final: in-person case study** with Kate and Sophie, Primrose Hill. Accepted 4 Dec; Nusrat briefed her on the format 7 Dec. |
+| **By Sun 13 Dec** | Deblock | Junior Performance Marketing Manager | **Home task** (1 hour max): send the workbook back, then book a 30-minute walkthrough call for after it's sent. |
+| **Wed 9 Dec, 12:00–14:30** | Carmoola | Growth Manager | **Final: in-person case study** with Kate and Sophie, Primrose Hill. Accepted 4 Dec; Nusrat briefed her 7 Dec and sent a good-luck note 8 Dec. |
 
 ## In process
 
@@ -25,7 +25,8 @@ interview times come from invites and confirmations sent by email.
 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | Call 10 Nov → in-office 18 Nov → portfolio 19 Nov → founder call 26 Nov → **Stephen 2 Dec:** very positive; leadership unsure on KPIs for the original role; deciding on budget for an extra headcount | Answer promised 3 Dec, not received. Check-ins 4 Dec and 7 Dec (LinkedIn). |
 | Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → CEO Aidan Rushby 2 Dec → Nusrat: feedback "really friggin good" | Final case study Wed 9 Dec 12:00–14:30, in person. Nusrat sent notes on what to expect and briefed her by phone (7 Dec). |
 | Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | TA 26 Nov → aptitude test → hiring manager Naomi 1 Dec → team interview booked | Team interview with Bradley and Matthew done 8 Dec; follow-up email sent same day. Then take-home case study presented in office with the CMO; she proposed Tue 15 Dec and asked for a decision by Wed 16 (7 Dec); awaiting Paulina's confirmation. |
-| Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | 3 Dec (LinkedIn) | Jack Malyon replied same day asking to talk | Call Tue 8 Dec 16:00. |
+| Deblock | Junior Performance Marketing Manager | 12 Nov (Workable + email to founders) | Call with Thomas 13 Nov → follow-up 20 Nov → closed 4 Dec after 14 days → **Nicolas replied 9 Dec** with a home task | Send workbook by Sun 13 Dec; book walkthrough call after. |
+| Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | 3 Dec (LinkedIn) | Jack Malyon replied same day asking to talk | Call with Jack was booked for Tue 8 Dec 16:00; outcome not in email yet. |
 
 ## No reply yet
 
@@ -56,7 +57,6 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 | Propel Digital | Paid Social Consultant | 19 Nov (recruiter) | Withdrew 3 Dec, before the stage 2 presentation. Fernando acknowledged the same day. |
 | Artis | Growth Marketing Associate | via Welcome to the Jungle | No response after 14 days since the 17 Nov screening (closed 1 Dec) |
 | BVNK | Product Marketing Manager | 29 Oct | No response after 14 days since the 20 Nov follow-up (closed 4 Dec) |
-| Deblock | Junior Performance Marketing Manager | 12 Nov | No response after 14 days since the 20 Nov follow-up (closed 4 Dec) |
 | Aave Labs | Senior Growth Marketing Manager | 17 Nov | No response after 14 days (closed 1 Dec) |
 | JPMorganChase | Conversion Rate Optimisation Manager | 12 Nov | No response after 14 days (closed 26 Nov) |
 | Jumpstart | Marketing stream | 12 Nov | Not progressed 18 Nov; matching-service call on 25 Nov cancelled |
