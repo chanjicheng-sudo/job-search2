@@ -5,7 +5,7 @@ from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
 
-**37 applications** · **5 in process** · **29 closed** · **3 no reply yet**
+**37 applications** · **4 in process** · **30 closed** · **3 no reply yet**
 
 **Rules:** follow up 7 days after the last contact on anything in process. An application with no response 14 days after the last contact counts as closed. If the company replies later, it moves back to In process.
 
@@ -13,17 +13,14 @@ interview times come from invites and confirmations sent by email.
 
 | When | Company | Role | What |
 |---|---|---|---|
-| By ~Wed 16 Dec | Noah | Digital Marketing Manager | Answer promised 3 Dec didn't come. Check-in 4 Dec; second LinkedIn message 7 Dec (two other opportunities at final decisions). Personal decision point ~16 Dec. |
 | Tue 15 Dec (proposed) | Moonfare | CRM Marketing Associate (Growth Associate) | Case study presentation in office (60 min) with the CMO, if the team interview went well. Decision expected 15–16 Dec. |
 | **By Sun 13 Dec** | Deblock | Junior Performance Marketing Manager | **Home task** (1 hour max): send the workbook back, then book a 30-minute walkthrough call for after it's sent. |
 | **Fri 11 Dec** | Carmoola | Growth Manager | **OFFER received 9 Dec** (written offer in hand). Questions to Pivotal Thu 10 Dec; catch-up with David Fri. Formal deadline in the letter: **Wed 16 Dec, 5pm**. |
-| **Thu 10 Dec, 8:00** | Noah | — | Coffee with Mike near Liverpool Street about "a different project". Stephen to send an update on the original role. |
 
 ## In process
 
 | Company | Role | Applied | Where it stands | Next |
 |---|---|---|---|---|
-| Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | Call 10 Nov → in-office 18 Nov → portfolio 19 Nov → founder call 26 Nov → **Stephen 2 Dec:** very positive; leadership unsure on KPIs for the original role; deciding on budget for an extra headcount | Answer promised 3 Dec, not received. Check-ins 4 Dec and 7 Dec (LinkedIn). |
 | Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → CEO Aidan Rushby 2 Dec → Nusrat: feedback "really friggin good" | **Offer 9 Dec** after the in-person final (met Kate, Sophie, Dan and Amy). Written offer received 9 Dec; formal deadline Wed 16 Dec, 5pm. Questions to Pivotal Thu 10 Dec; catch-up with David Fri 11 Dec. |
 | Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | TA 26 Nov → aptitude test → hiring manager Naomi 1 Dec → team interview booked | Team interview with Bradley and Matthew done 8 Dec; follow-up email sent same day. Then take-home case study presented in office with the CMO; she proposed Tue 15 Dec and asked for a decision by Wed 16 (7 Dec); awaiting Paulina's confirmation. |
 | Deblock | Junior Performance Marketing Manager | 12 Nov (Workable + email to founders) | Call with Thomas 13 Nov → follow-up 20 Nov → closed 4 Dec after 14 days → **Nicolas replied 9 Dec** with a home task | Send workbook by Sun 13 Dec; book walkthrough call after. |
@@ -55,6 +52,7 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 
 | Company | Role | Applied | Outcome |
 |---|---|---|---|
+| Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | **No, 10 Dec** (Mike told Jessie in person at coffee). Got to the final stage: founder call 26 Nov. Mike raised a separate "different project"; details to follow. |
 | Propel Digital | Paid Social Consultant | 19 Nov (recruiter) | Withdrew 3 Dec, before the stage 2 presentation. Fernando acknowledged the same day. |
 | Artis | Growth Marketing Associate | via Welcome to the Jungle | No response after 14 days since the 17 Nov screening (closed 1 Dec) |
 | BVNK | Product Marketing Manager | 29 Oct | No response after 14 days since the 20 Nov follow-up (closed 4 Dec) |
