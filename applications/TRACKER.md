@@ -1,11 +1,11 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 10 Dec 2026. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 11 Dec 2026. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
 
-**37 applications** · **4 in process** · **30 closed** · **3 no reply yet**
+**37 applications** · **3 in process** · **31 closed** · **1 offer accepted (Carmoola)** · **3 no reply yet**
 
 **Rules:** follow up 7 days after the last contact on anything in process. An application with no response 14 days after the last contact counts as closed. If the company replies later, it moves back to In process.
 
@@ -13,16 +13,14 @@ interview times come from invites and confirmations sent by email.
 
 | When | Company | Role | What |
 |---|---|---|---|
-| Tue 15 Dec (proposed) | Moonfare | CRM Marketing Associate (Growth Associate) | Case study presentation in office (60 min) with the CMO, if the team interview went well. Decision expected 15–16 Dec. |
 | **By Sun 13 Dec** | Deblock | Junior Performance Marketing Manager | **Home task** (1 hour max): send the workbook back, then book a 30-minute walkthrough call for after it's sent. |
-| **Fri 11 Dec** | Carmoola | Growth Manager | **OFFER received 9 Dec** (written offer in hand). Questions to Pivotal Thu 10 Dec; catch-up with David Fri. Formal deadline in the letter: **Wed 16 Dec, 5pm**. |
+| **Fri 11 Dec** | Carmoola | Growth Manager | **OFFER ACCEPTED 10 Dec.** Nusrat to call about next steps (start date, contract). February arrangements: Kate said they'll find a way to make it work; written confirmation of the exact dates still to come. |
 
 ## In process
 
 | Company | Role | Applied | Where it stands | Next |
 |---|---|---|---|---|
-| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov ("loved" her) → CEO Aidan Rushby 2 Dec → Nusrat: feedback "really friggin good" | **Offer 9 Dec** after the in-person final (met Kate, Sophie, Dan and Amy). Written offer received 9 Dec; formal deadline Wed 16 Dec, 5pm. Questions to Pivotal Thu 10 Dec; catch-up with David Fri 11 Dec. |
-| Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | TA 26 Nov → aptitude test → hiring manager Naomi 1 Dec → team interview booked | Team interview with Bradley and Matthew done 8 Dec; follow-up email sent same day. Then take-home case study presented in office with the CMO; she proposed Tue 15 Dec and asked for a decision by Wed 16 (7 Dec); awaiting Paulina's confirmation. |
+| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov → CEO Aidan Rushby 2 Dec → in-person final 9 Dec → **offer 9 Dec** → questions to Sophie and Kate 10 Dec, Kate replied same day | **Accepted 10 Dec.** Next: start date, contract, written confirmation of February dates. |
 | Deblock | Junior Performance Marketing Manager | 12 Nov (Workable + email to founders) | Call with Thomas 13 Nov → follow-up 20 Nov → closed 4 Dec after 14 days → **Nicolas replied 9 Dec** with a home task | Send workbook by Sun 13 Dec; book walkthrough call after. |
 | Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | 3 Dec (LinkedIn) | Jack Malyon replied same day asking to talk | Call with Jack was booked for Tue 8 Dec 16:00; outcome not in email yet. |
 
@@ -52,6 +50,7 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 
 | Company | Role | Applied | Outcome |
 |---|---|---|---|
+| Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | **Withdrew 10 Dec** after accepting Carmoola. Had reached the case study stage (TA → aptitude → Naomi → team interview with Brad and Matthew). |
 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | **No, 10 Dec** (Mike told Jessie in person at coffee). Got to the final stage: founder call 26 Nov. Mike raised a separate "different project"; details to follow. |
 | Propel Digital | Paid Social Consultant | 19 Nov (recruiter) | Withdrew 3 Dec, before the stage 2 presentation. Fernando acknowledged the same day. |
 | Artis | Growth Marketing Associate | via Welcome to the Jungle | No response after 14 days since the 17 Nov screening (closed 1 Dec) |
