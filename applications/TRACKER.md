@@ -1,11 +1,11 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 11 Dec 2026. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 12 Dec 2026. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
 
-**37 applications** · **3 in process** · **31 closed** · **1 offer accepted (Carmoola)** · **3 no reply yet**
+**37 applications** · **2 in process** · **32 closed** · **1 offer accepted (Carmoola)** · **3 no reply yet**
 
 **Rules:** follow up 7 days after the last contact on anything in process. An application with no response 14 days after the last contact counts as closed. If the company replies later, it moves back to In process.
 
@@ -13,15 +13,13 @@ interview times come from invites and confirmations sent by email.
 
 | When | Company | Role | What |
 |---|---|---|---|
-| **By Sun 13 Dec** | Deblock | Junior Performance Marketing Manager | **Home task** (1 hour max): send the workbook back, then book a 30-minute walkthrough call for after it's sent. |
-| **Fri 11 Dec** | Carmoola | Growth Manager | **OFFER ACCEPTED 10 Dec.** Nusrat to call about next steps (start date, contract). February arrangements: Kate said they'll find a way to make it work; written confirmation of the exact dates still to come. |
+| **Next** | Carmoola | Growth Manager | **OFFER ACCEPTED 10 Dec.** Details sent to Nusrat 11 Dec (start early Jan); she's telling Carmoola and requesting the contract. Get the February dates confirmed in writing. |
 
 ## In process
 
 | Company | Role | Applied | Where it stands | Next |
 |---|---|---|---|---|
-| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov → CEO Aidan Rushby 2 Dec → in-person final 9 Dec → **offer 9 Dec** → questions to Sophie and Kate 10 Dec, Kate replied same day | **Accepted 10 Dec.** Next: start date, contract, written confirmation of February dates. |
-| Deblock | Junior Performance Marketing Manager | 12 Nov (Workable + email to founders) | Call with Thomas 13 Nov → follow-up 20 Nov → closed 4 Dec after 14 days → **Nicolas replied 9 Dec** with a home task | Send workbook by Sun 13 Dec; book walkthrough call after. |
+| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov → CEO Aidan Rushby 2 Dec → in-person final 9 Dec → **offer 9 Dec** → questions to Sophie and Kate 10 Dec, Kate replied same day | **Accepted 10 Dec.** Details sent to Nusrat 11 Dec; contract requested, start early Jan. Still need the February dates in writing. |
 | Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | 3 Dec (LinkedIn) | Jack Malyon replied same day asking to talk | Call with Jack was booked for Tue 8 Dec 16:00; outcome not in email yet. |
 
 ## No reply yet
@@ -40,7 +38,7 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 |---|---|---|---|---|---|
 | Cleo | Growth Marketing Manager, Performance | 20 Nov | Email | 4 (Chris, Lucy, Renaldo, Amanda) | No reply yet |
 | Aave Labs | Senior Growth Marketing Manager | 17 Nov | Email | 5 (Sandra, Ale, Ronan, Simran, Muna) | No reply |
-| Deblock | Junior Performance Marketing Manager | 12 Nov | Email | 3 (Jean, Thomas, Nicolas) | **Replied.** Jean offered an interview within the hour, call with Thomas 13 Nov |
+| Deblock | Junior Performance Marketing Manager | 12 Nov | Email | 3 (Jean, Thomas, Nicolas) | **Replied.** Jean offered an interview within the hour, call with Thomas 13 Nov. Withdrew 11 Dec |
 | BVNK | Product Marketing Manager | before 11 Nov | Referral, then email | Referral led to the interview; Vizma and Emma emailed after it | **Got an interview** (no reply to the outreach itself) |
 | eToro | Junior Marketing Manager (UK) | 6 Nov | Email | 3, plus 5 in cc | No reply |
 | Bleap | Operations Manager | 5 Nov | Email | Careers inbox, 3 founders in cc | No reply |
@@ -50,8 +48,9 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 
 | Company | Role | Applied | Outcome |
 |---|---|---|---|
-| Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | **Withdrew 10 Dec** after accepting Carmoola. Had reached the case study stage (TA → aptitude → Naomi → team interview with Brad and Matthew). |
-| Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | **No, 10 Dec** (Mike told Jessie in person at coffee). Got to the final stage: founder call 26 Nov. Mike raised a separate "different project"; details to follow. |
+| Deblock | Junior Performance Marketing Manager | 12 Nov (Workable + email to founders) | **Withdrew 11 Dec** before the home task, after accepting Carmoola. Had reached the home task stage (call with Thomas 13 Nov). |
+| Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | **Withdrew 10 Dec** after accepting Carmoola. Had reached the case study stage (TA → aptitude → Naomi → team interview with Brad and Matthew). Paulina acknowledged 11 Dec. |
+| Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | **No, 10 Dec** (Mike told Jessie in person at coffee; Stephen confirmed by email 11 Dec: they want someone more senior). Got to the final stage: founder call 26 Nov. Mike raised a separate "different project"; details to follow. |
 | Propel Digital | Paid Social Consultant | 19 Nov (recruiter) | Withdrew 3 Dec, before the stage 2 presentation. Fernando acknowledged the same day. |
 | Artis | Growth Marketing Associate | via Welcome to the Jungle | No response after 14 days since the 17 Nov screening (closed 1 Dec) |
 | BVNK | Product Marketing Manager | 29 Oct | No response after 14 days since the 20 Nov follow-up (closed 4 Dec) |
