@@ -1,6 +1,6 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 12 Dec 2026. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 13 Dec 2026. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
@@ -50,7 +50,7 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 |---|---|---|---|
 | Deblock | Junior Performance Marketing Manager | 12 Nov (Workable + email to founders) | **Withdrew 11 Dec** before the home task, after accepting Carmoola. Had reached the home task stage (call with Thomas 13 Nov). |
 | Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | **Withdrew 10 Dec** after accepting Carmoola. Had reached the case study stage (TA → aptitude → Naomi → team interview with Brad and Matthew). Paulina acknowledged 11 Dec. |
-| Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | **No, 10 Dec** (Mike told Jessie in person at coffee; Stephen confirmed by email 11 Dec: they want someone more senior). Got to the final stage: founder call 26 Nov. Mike raised a separate "different project"; details to follow. |
+| Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | **No, 10 Dec** (Mike told Jessie in person at coffee; Stephen confirmed by email 11 Dec: they want someone more senior; Jessie replied with thanks 12 Dec). Got to the final stage: founder call 26 Nov. Mike raised a separate "different project"; details to follow. |
 | Propel Digital | Paid Social Consultant | 19 Nov (recruiter) | Withdrew 3 Dec, before the stage 2 presentation. Fernando acknowledged the same day. |
 | Artis | Growth Marketing Associate | via Welcome to the Jungle | No response after 14 days since the 17 Nov screening (closed 1 Dec) |
 | BVNK | Product Marketing Manager | 29 Oct | No response after 14 days since the 20 Nov follow-up (closed 4 Dec) |
