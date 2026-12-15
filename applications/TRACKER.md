@@ -1,11 +1,11 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 13 Dec 2026. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 15 Dec 2026. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
 
-**37 applications** · **2 in process** · **32 closed** · **1 offer accepted (Carmoola)** · **3 no reply yet**
+**37 applications** · **2 in process** · **32 closed** · **1 offer accepted and signed (Carmoola, starts 5 Jan)** · **3 no reply yet**
 
 **Rules:** follow up 7 days after the last contact on anything in process. An application with no response 14 days after the last contact counts as closed. If the company replies later, it moves back to In process.
 
@@ -13,13 +13,13 @@ interview times come from invites and confirmations sent by email.
 
 | When | Company | Role | What |
 |---|---|---|---|
-| **Next** | Carmoola | Growth Manager | **OFFER ACCEPTED 10 Dec.** Details sent to Nusrat 11 Dec (start early Jan); she's telling Carmoola and requesting the contract. Get the February dates confirmed in writing. |
+| **Mon 5 Jan** | Carmoola | Growth Manager | **Start date.** Contract signed 14 Dec via Rippling, after Sophie answered your contract questions. February dates still to be confirmed in writing. |
 
 ## In process
 
 | Company | Role | Applied | Where it stands | Next |
 |---|---|---|---|---|
-| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov → CEO Aidan Rushby 2 Dec → in-person final 9 Dec → **offer 9 Dec** → questions to Sophie and Kate 10 Dec, Kate replied same day | **Accepted 10 Dec.** Details sent to Nusrat 11 Dec; contract requested, start early Jan. Still need the February dates in writing. |
+| Carmoola | Growth Manager | via Pivotal London (recruiter call 18 Nov) | Kate 23 Nov → Sophie 26 Nov → CEO Aidan Rushby 2 Dec → in-person final 9 Dec → **offer 9 Dec** → questions to Sophie and Kate 10 Dec, Kate replied same day | **Accepted 10 Dec, signed 14 Dec.** Starts 5 Jan. Still need the February dates in writing. |
 | Acquire Search | Growth Marketing Manager (Consumer App / FinTech) | 3 Dec (LinkedIn) | Jack Malyon replied same day asking to talk | Call with Jack was booked for Tue 8 Dec 16:00; outcome not in email yet. |
 
 ## No reply yet
