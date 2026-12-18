@@ -1,6 +1,6 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 15 Dec 2026. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 18 Dec 2026. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
@@ -68,7 +68,7 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 | Bleap | Operations Manager | 5 Nov | No response after 14 days (closed 19 Nov) |
 | Alpaca | Crypto Operations Associate – EMEA | 6 Nov | No response after 14 days (closed 20 Nov) |
 | eToro | Junior Marketing Manager (UK) | 6 Nov | No response after 14 days (closed 20 Nov) |
-| Plasma | Growth Lead – Performance Marketing | 27 Oct | Closed 20 Nov (marked by Jessie). Spoke to Charlotte: not the experience level she wanted. Jumpstart re-surfaced it 5 Dec; Kabir chose not to put her forward (6 Dec). |
+| Plasma | Growth Lead – Performance Marketing | 27 Oct | Closed 20 Nov (marked by Jessie). Spoke to Charlotte: not the experience level she wanted. Jumpstart re-surfaced it 5 Dec; Kabir chose not to put her forward (6 Dec). Jumpstart confirmed 17 Dec that Plasma closed the role. |
 | Tonic Health | DTC Growth Manager (remote) | via Pivotal London 30 Nov | Closed 8 Dec (marked by Jessie) |
 | Lucky Egg (via Pivotal London) | Role from recruiter spec | 4 Nov | Closed 20 Nov (marked by Jessie) |
 | Kraken | AI Growth Ops | 29 Oct | Rejected 30 Oct |
