@@ -1,11 +1,11 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 18 Dec 2026. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 19 Dec 2026. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
 
-**37 applications** · **2 in process** · **32 closed** · **1 offer accepted and signed (Carmoola, starts 5 Jan)** · **3 no reply yet**
+**39 applications** · **2 in process** · **32 closed** · **1 offer accepted and signed (Carmoola, starts 5 Jan)** · **5 no reply yet**
 
 **Rules:** follow up 7 days after the last contact on anything in process. An application with no response 14 days after the last contact counts as closed. If the company replies later, it moves back to In process.
 
@@ -26,6 +26,8 @@ interview times come from invites and confirmations sent by email.
 
 | Company | Role | Applied | Closes on |
 |---|---|---|---|
+| Merge | Marketing Associate | 18 Dec (Ashby) | 1 Jan |
+| eToro | Junior Marketing Manager (UK) | 18 Dec (re-applied; first try 6 Nov) | 1 Jan |
 | Blitzed | Senior Digital Marketing Manager | 20 Nov | 4 Dec |
 | Cleo | Growth Marketing Manager, Performance | 20 Nov | 4 Dec |
 | Decentralized Masters | CRO Strategist | 21 Nov | 5 Dec |
