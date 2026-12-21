@@ -9,4 +9,4 @@ I have been following Kraken's work for a long time as a competitor. I like the 
 
 **What is your favorite aspect of our platform?**
 
-Having both Kraken and Kraken Pro. Most exchanges only cover one type of user, either the pros (Binance, for example) or people who are not crypto native (Revolut, eToro). Kraken and Coinbase are two of the few platforms that make it easy to move from simple buying to advanced trading in one place. Kraken also offers prop trading, which makes it one of the few retail platforms that does. It targets users who want to try trading on a bigger scale but are sceptical about risking their own money.
+Having both Kraken and Kraken Pro. Most exchanges only cover one type of user, either the pros (Binance, for example) or people who are not crypto native (Revolut, eToro). Kraken and Coinbase are two of the few platforms that make it easy to move from simple buying to advanced trading in one place. Kraken is also the first major exchange to offer prop trading inside its own platform, through Kraken Prop. It targets users who want to try trading on a bigger scale but are sceptical about risking their own money.
