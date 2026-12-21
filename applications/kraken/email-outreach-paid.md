@@ -22,7 +22,7 @@ A few things I have done that fit the role.
 
 I also built agentic reporting with Claude Code, now a company-wide dashboard, so every test has the numbers behind it.
 
-I have been following Kraken for a long time as a competitor, and I like how you run ambassadors, UGC and educational content side by side, because different content wins in different markets.
+I really like Kraken because you are building an ecosystem, with the wallet, the card and the trading platform in one place. When users can trade, hold and spend in one app, it is much easier to retain them and keep their money on the platform. In my view, the only competitor offering a similar ecosystem at scale is Coinbase, while Binance and Bybit are more crypto native.
 
 I have the right to work in the UK and do not require visa sponsorship, now or in the future.
 
