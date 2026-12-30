@@ -1,11 +1,11 @@
 # Application tracker
 
-Built from Gmail, from 21 Oct 2026. Last updated 22 Dec 2026. Refreshed
+Built from Gmail, from 21 Oct 2026. Last updated 30 Dec 2026. Refreshed
 from Gmail every day at 07:17 UK time.
 Dates are when the confirmation or reply arrived. Calendar not yet connected, so
 interview times come from invites and confirmations sent by email.
 
-**40 applications** · **2 in process** · **32 closed** · **1 offer accepted and signed (Carmoola, starts 5 Jan)** · **6 no reply yet**
+**40 applications** · **2 in process** · **33 closed** · **1 offer accepted and signed (Carmoola, starts 5 Jan)** · **5 no reply yet**
 
 **Rules:** follow up 7 days after the last contact on anything in process. An application with no response 14 days after the last contact counts as closed. If the company replies later, it moves back to In process.
 
@@ -28,7 +28,6 @@ interview times come from invites and confirmations sent by email.
 |---|---|---|---|
 | Kraken | Performance Marketing Manager | 21 Dec (Ashby) | 4 Jan |
 | Merge | Marketing Associate | 18 Dec (Ashby) | 1 Jan |
-| eToro | Junior Marketing Manager (UK) | 18 Dec (re-applied; first try 6 Nov) | 1 Jan |
 | Blitzed | Senior Digital Marketing Manager | 20 Nov | 4 Dec |
 | Cleo | Growth Marketing Manager, Performance | 20 Nov | 4 Dec |
 | Decentralized Masters | CRO Strategist | 21 Nov | 5 Dec |
@@ -52,6 +51,7 @@ From the Sent folder. LinkedIn messages are not visible in Gmail, so they appear
 
 | Company | Role | Applied | Outcome |
 |---|---|---|---|
+| eToro | Junior Marketing Manager (UK) | 18 Dec (re-applied) | Rejected 29 Dec |
 | Deblock | Junior Performance Marketing Manager | 12 Nov (Workable + email to founders) | **Withdrew 11 Dec** before the home task, after accepting Carmoola. Had reached the home task stage (call with Thomas 13 Nov). |
 | Moonfare | CRM Marketing Associate (Growth Associate) | 5 Nov | **Withdrew 10 Dec** after accepting Carmoola. Had reached the case study stage (TA → aptitude → Naomi → team interview with Brad and Matthew). Paulina acknowledged 11 Dec. |
 | Noah | Digital Marketing Manager | 29 Oct (LinkedIn) | **No, 10 Dec** (Mike told Jessie in person at coffee; Stephen confirmed by email 11 Dec: they want someone more senior; Jessie replied with thanks 12 Dec). Got to the final stage: founder call 26 Nov. Mike raised a separate "different project"; details to follow. |
